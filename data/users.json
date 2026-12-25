@@ -1,1 +1,58 @@
-[]
+[
+  {
+    "id": "usr_1797578854746_i1xos",
+    "name": "Arvind V",
+    "email": "varvind2026@gmail.com",
+    "workspace": "Demo",
+    "plan_tier": "free",
+    "monthly_token_quota": 10000,
+    "tokens_used": 0,
+    "monthlySpendUSD": 0,
+    "baselineSpendUSD": 0,
+    "monthlyBudgetUSD": 462.42774566473986,
+    "autopilotMode": "conservative",
+    "hasConfiguredBudget": true,
+    "rules": [],
+    "apiKeys": [
+      {
+        "id": "key_1797578854746",
+        "name": "Default Live Gateway Key",
+        "key_prefix": "oir_live_t6gyh8",
+        "full_key": "oir_live_t6gyh8jd8cd4qnen",
+        "environment": "live",
+        "rate_limit": 600,
+        "rate_limit_rpm": 600,
+        "created_at": "Just now",
+        "last_used_at": "Never",
+        "is_active": true
+      }
+    ],
+    "logs": [],
+    "slaEscrowContracts": [],
+    "webhookConfig": {
+      "enabled": false,
+      "endpoint": "",
+      "secretKey": ""
+    },
+    "teamMembers": [
+      {
+        "id": "mem_owner",
+        "name": "Arvind V",
+        "email": "varvind2026@gmail.com",
+        "role": "Owner (Primary)",
+        "permissions": [
+          "all"
+        ],
+        "tokenQuota": "Unlimited"
+      }
+    ],
+    "federationSettings": {
+      "enabled": true,
+      "globalPriorsWeight": 0.35,
+      "differentialPrivacyEpsilon": 0.5
+    },
+    "pin": "oir_hash_v2:7977e1703fab5edd53b70eb0201450ce0b20cb315ad685881982dac6a2b9dbd4",
+    "currency": "INR",
+    "created_at": "2026-12-18T07:27:34.746Z"
+  }
+]
